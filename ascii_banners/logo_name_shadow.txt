@@ -1,0 +1,4 @@
+#!name My Name: Shadow
+#!render shadow
+#!text {name}
+#!theme gold

@@ -1,0 +1,5 @@
+#!name HUD: My Title
+#!render hud
+#!sub SYSTEM ONLINE
+#!theme neon
+#!frame none

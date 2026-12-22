@@ -1,0 +1,5 @@
+#!name Ribbon: Termux
+#!render ribbon
+#!text TERMUX
+#!frame none
+#!theme candy

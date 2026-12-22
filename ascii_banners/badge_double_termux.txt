@@ -1,0 +1,6 @@
+#!name Double Frame: Termux
+#!render double
+#!text TERMUX
+#!sub t e r m i n a l   f i r s t
+#!frame none
+#!theme gold

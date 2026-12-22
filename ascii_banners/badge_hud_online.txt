@@ -1,0 +1,6 @@
+#!name HUD: System Online
+#!render hud
+#!text TERMUX
+#!sub SYSTEM ONLINE
+#!frame none
+#!theme ocean

@@ -1,0 +1,20 @@
+{
+  "banners": [
+    {
+      "name": "Hello (sample)",
+      "theme": "ocean",
+      "art": "█ █ █▀▀ █   █   ▄▀▄\n█▀█ █▀  █   █   █ █\n▀ ▀ ▀▀▀ ▀▀▀ ▀▀▀  ▀ "
+    },
+    {
+      "name": "Welcome (sample)",
+      "theme": "sunset",
+      "art": "█ █ ███ █    ██  █  █ █ ███\n█ █ █   █   █   █ █ ███ █  \n███ ██  █   █   █ █ ███ ██ \n███ █   █   █   █ █ █ █ █  \n█ █ ███ ███  ██  █  █ █ ███"
+    },
+    {
+      "name": "Markup (sample)",
+      "markup": true,
+      "frame": "none",
+      "art": "[bold #ff5f87]Hello[/] [bold #5fd7ff]Termux[/]\n[#8a8fb5]colours with Rich markup[/]"
+    }
+  ]
+}

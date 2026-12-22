@@ -1,0 +1,4 @@
+#!name My Name: Compact
+#!render half
+#!text {name}
+#!theme ice

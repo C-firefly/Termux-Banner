@@ -1,0 +1,3 @@
+#!name My Title: Shadow
+#!render shadow
+#!theme lava

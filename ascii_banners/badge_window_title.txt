@@ -1,0 +1,5 @@
+#!name Window: My Title
+#!render window
+#!host termux
+#!theme cyberpunk
+#!frame none

@@ -1,0 +1,6 @@
+#!name Window: Termux
+#!render window
+#!text TERMUX
+#!host termux
+#!frame none
+#!theme matrix
